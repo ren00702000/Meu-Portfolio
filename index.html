@@ -1,13 +1,81 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>meu-portfolio</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<title>Kharen Silna — Graphic Designer &amp; Visual Artist</title>
+<meta name="claude:search" content="Personal portfolio hero for Kharen Silna, graphic designer and visual artist. Magenta bold "Kharen" with italic serif "Silna" over a dotted technical grid, a swinging clear ID badge on a pink lanyard and a hand-drawn pill navigation with doodle slots. At the bottom, a rounded Selected work card that opens a full-screen draggable 3D gallery of project cards. Light and dark themes. Inspired by motion typography studies.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;900&family=Playfair+Display:ital,wght@1,500&family=Anton&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<nav class="pill" aria-label="Main">
+  <svg class="sketch" viewBox="0 0 293 76" preserveAspectRatio="none" aria-hidden="true"><path d="M36 6C100 1 195 3 258 6c40 3 38 60 0 64C195 76 98 74 36 70-4 66-2 10 36 6Z"/></svg>
+  <!-- DOODLE PLACEHOLDERS: replace each <span class="ph"> with <img src="images/doodle-home.png" alt=""> etc. -->
+  <a href="#top" aria-label="Home"><span class="ph"></span></a>
+  <a href="#work" aria-label="Work"><span class="ph"></span></a>
+  <a href="#contact" aria-label="Contact"><span class="ph"></span></a>
+</nav>
+<button class="theme-btn" id="theme" type="button" aria-label="Toggle light and dark mode">
+  <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+  <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+
+<main id="top">
+<section class="hero" aria-label="Kharen Silna, graphic designer and visual artist">
+  <div class="grid" aria-hidden="true"></div>
+
+  <div class="badge" aria-hidden="true">
+    <div class="strap"></div><div class="crimp"></div>
+    <div class="holder"><div class="slot"></div><div class="card"><b>Kharen</b><div class="photo"></div><small>Graphic Designer</small><div class="bar"></div></div></div>
+    <div class="ring"></div>
+  </div>
+
+  <div class="name">
+    <h1 aria-label="Kharen Silna"><span class="k" aria-hidden="true">Kharen</span><span class="s" aria-hidden="true">Silna<i class="dot"></i></span></h1>
+    <div class="moon-doodle" aria-hidden="true"><svg viewBox="0 0 60 60"><circle cx="26" cy="32" r="17" fill="#d9336f"/><circle cx="34" cy="26" r="18" fill="none" stroke="var(--ring)" stroke-width="2.5"/></svg></div>
+  </div>
+</section>
+</main>
+
+<section class="work-section" id="work" aria-label="Selected work gallery">
+  <div class="work-track">
+    <div class="work-sticky">
+      <div class="work-frame" id="workFrame" style="--expand:0;--frame-width:59vw;--frame-height:58svh;--frame-radius:60px">
+        <div class="g-gallery" id="gallery"><div class="g-world" id="world"></div></div>
+        <div class="g-refl"></div>
+        <div class="g-lens"></div>
+        <div class="g-ui">
+          <div class="g-brand">Kharen Silna — Selected</div>
+          <div class="g-counter" id="counter"></div>
+          <button class="g-close" id="galleryClose" type="button" aria-label="Close full-screen gallery">Close <span aria-hidden="true">×</span></button>
+          <div class="g-hint" id="galleryHint">Scroll to expand · Drag to explore</div>
+        </div>
+      </div>
+      <div class="work-caption" id="workCaption">SELECTED WORK <span>SCROLL TO EXPLORE</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact-outro" id="contact" aria-label="Contact">
+  <div class="outro-main">
+    <h2>Tem um<br>projeto<em>em mente?</em></h2>
+    <a class="outro-link" href="mailto:hello@kharensilna.com">Vamos conversar <span aria-hidden="true">↑</span></a>
+  </div>
+  <!-- DOODLE PLACEHOLDERS: envelope, WhatsApp, Instagram, paper plane. Set the real hrefs. -->
+  <div class="doodles">
+    <a class="d1" href="mailto:hello@kharensilna.com" aria-label="Email"><span class="ph"></span></a>
+    <a class="d2" href="#" aria-label="WhatsApp"><span class="ph"></span></a>
+    <a class="d3" href="#" aria-label="Instagram"><span class="ph"></span></a>
+    <a class="d4" href="#" aria-label="Telegram"><span class="ph"></span></a>
+  </div>
+</section>
+
+  <script src="scripts/script.js" defer></script>
+</body>
 </html>
